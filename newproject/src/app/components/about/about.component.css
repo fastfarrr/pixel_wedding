@@ -1,0 +1,44 @@
+.About-area {
+  background-color: #e8dccb; /* muted taupe */
+  color: #2b2b2b;
+  padding: 80px 0;
+}
+
+.About-area h1 {
+  color: #8b6f47; /* antique gold */
+  font-weight: 700;
+}
+
+/* Animation */
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-card {
+  border: none;
+  border-radius: 15px;
+  background-color: #fff7ee;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: slideUp 0.8s ease forwards;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-card .card-title {
+  color: #8b6f47;
+  font-weight: 700;
+}
+
+.about-card .text-muted {
+  color: #6b5b4b !important;
+}

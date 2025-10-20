@@ -1,0 +1,23 @@
+:host {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.banner-area,
+.banner-area * {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.carousel-item {
+  height: 100vh; /* or fixed height like 600px */
+  min-height: 500px;
+  background-size: cover;
+  background-position: center center; 
+  background-repeat: no-repeat;
+}
+
+.carousel-inner {
+  background-color: #000; /* prevent white gap between slides */
+}
